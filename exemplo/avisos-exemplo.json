@@ -1,0 +1,173 @@
+{
+ "referencia": "2026-12-16",
+ "canais": [
+  {
+   "nome": "Turma 3B",
+   "publico": "alunos e responsáveis"
+  },
+  {
+   "nome": "Equipe da cantina",
+   "publico": "funcionários"
+  },
+  {
+   "nome": "Clube de leitura",
+   "publico": "membros"
+  }
+ ],
+ "avisos": [
+  {
+   "id": "a1",
+   "titulo": "Prova de matemática mudou para sexta",
+   "canal": "Turma 3B",
+   "urgencia": "critica",
+   "expira_em": "2026-12-18",
+   "publico_total": 30,
+   "confirmacoes": [
+    "Aluno 01",
+    "Aluno 02",
+    "Aluno 03",
+    "Aluno 04",
+    "Aluno 05",
+    "Aluno 06",
+    "Aluno 07",
+    "Aluno 08",
+    "Aluno 09",
+    "Aluno 10",
+    "Aluno 11",
+    "Aluno 12",
+    "Aluno 13",
+    "Aluno 14",
+    "Aluno 15",
+    "Aluno 16",
+    "Aluno 17",
+    "Aluno 18",
+    "Aluno 19",
+    "Aluno 20",
+    "Aluno 21"
+   ],
+   "texto": "A prova será sexta às 9h na sala 12. Confirme a leitura até quinta."
+  },
+  {
+   "id": "a2",
+   "titulo": "Reunião de responsáveis remarcada",
+   "canal": "Turma 3B",
+   "urgencia": "alta",
+   "expira_em": "2026-12-20",
+   "publico_total": 30,
+   "confirmacoes": [
+    "Aluno 01",
+    "Aluno 02",
+    "Aluno 03",
+    "Aluno 04",
+    "Aluno 05",
+    "Aluno 06",
+    "Aluno 07",
+    "Aluno 08",
+    "Aluno 09",
+    "Aluno 10",
+    "Aluno 11",
+    "Aluno 12",
+    "Aluno 13",
+    "Aluno 14",
+    "Aluno 15",
+    "Aluno 16",
+    "Aluno 17",
+    "Aluno 18",
+    "Aluno 19",
+    "Aluno 20",
+    "Aluno 21",
+    "Aluno 22",
+    "Aluno 23",
+    "Aluno 24",
+    "Aluno 25",
+    "Aluno 26",
+    "Aluno 27"
+   ],
+   "texto": "Nova data: segunda às 19h no auditório. Responda confirmando presença."
+  },
+  {
+   "id": "a3",
+   "titulo": "Cardápio da semana publicado",
+   "canal": "Equipe da cantina",
+   "urgencia": "media",
+   "expira_em": "2026-12-21",
+   "publico_total": 12,
+   "confirmacoes": [
+    "Colega 01",
+    "Colega 02",
+    "Colega 03",
+    "Colega 04",
+    "Colega 05",
+    "Colega 06",
+    "Colega 07",
+    "Colega 08",
+    "Colega 09",
+    "Colega 10",
+    "Colega 11"
+   ],
+   "texto": "Confira o cardápio e verifique os itens sem lactose até amanhã."
+  },
+  {
+   "id": "a4",
+   "titulo": "Troca de turno no feriado",
+   "canal": "Equipe da cantina",
+   "urgencia": "alta",
+   "expira_em": "2026-12-17",
+   "publico_total": 12,
+   "confirmacoes": [
+    "Colega 01",
+    "Colega 02",
+    "Colega 03",
+    "Colega 04",
+    "Colega 05",
+    "Colega 06"
+   ],
+   "texto": "Quem trabalha no feriado precisa confirmar o turno até hoje às 18h."
+  },
+  {
+   "id": "a5",
+   "titulo": "Encontro de dezembro do clube",
+   "canal": "Clube de leitura",
+   "urgencia": "baixa",
+   "expira_em": "2026-12-28",
+   "publico_total": 18,
+   "confirmacoes": [
+    "Membro 01",
+    "Membro 02",
+    "Membro 03",
+    "Membro 04",
+    "Membro 05",
+    "Membro 06",
+    "Membro 07",
+    "Membro 08",
+    "Membro 09",
+    "Membro 10",
+    "Membro 11",
+    "Membro 12",
+    "Membro 13",
+    "Membro 14"
+   ],
+   "texto": "Vamos discutir o capítulo final. Traga suas anotações e venha às 17h."
+  },
+  {
+   "id": "a6",
+   "titulo": "AVISO IMPORTANTE LEIAM",
+   "canal": "Turma 3B",
+   "urgencia": "media",
+   "expira_em": "2026-12-10",
+   "publico_total": 30,
+   "confirmacoes": [
+    "Aluno 01",
+    "Aluno 02",
+    "Aluno 03",
+    "Aluno 04",
+    "Aluno 05",
+    "Aluno 06",
+    "Aluno 07",
+    "Aluno 08",
+    "Aluno 09"
+   ],
+   "texto": "Coisas da semana passada."
+  }
+ ]
+}
